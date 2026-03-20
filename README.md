@@ -1,2 +1,3 @@
-# super-music-streaming-pem5
-Automated issue comment bot repository
+# Super Music Streaming Pem5
+
+Automated issue comment bot repository.
